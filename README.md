@@ -1,5 +1,7 @@
 # Selenium-Learning-Guide
-A set of files that helps beginners to achieve syntax fluency and helps to understand how basic concepts of selenium works.&#10;
+A set of files that helps beginners to achieve syntax fluency and helps to understand how basic concepts of selenium works.
+
+##Files
 1)Alerts.py: Demonstrates how to handle alerts , confirms , prompts.
 2)Buttons.py: Demonstrates multiple way of clicking buttons mainly using Xpath , Css Selectors , HTML tags.
 3)Checbox.py: How to work with checkbox.
